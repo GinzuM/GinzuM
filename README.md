@@ -1,7 +1,7 @@
 <div align="center">
 
   # Olá, eu sou o Ginzu 👋
-  ### `Raphael Alencar` — Analista de TI | Redes & Cibersegurança | Dev (Sistemas & Jogos)
+  ### `Raphael S.` — Analista de TI | Redes & Cibersegurança | Dev (Sistemas & Jogos)
 
   *Infraestrutura, defesa cibernética e código — construindo repertório técnico de ponta a ponta.*
 
