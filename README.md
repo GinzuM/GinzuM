@@ -75,8 +75,3 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 * 🌐 **`ginzu-interactive-cv`** — Currículo web interativo *(em planejamento)*.
 
 ---
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GinzuM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D4EDD&icon_color=E63946&text_color=C9D1D9" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GinzuM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D4EDD&text_color=C9D1D9" height="165" />
-</div>
