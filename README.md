@@ -73,5 +73,3 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 
 * 📘 **[`infra-sec-field-notes`](https://github.com/GinzuM/infra-sec-field-notes)** — Diário técnico com topologias, troubleshooting e labs de redes/segurança.
 * 🌐 **`ginzu-interactive-cv`** — Currículo web interativo *(em planejamento)*.
-
----
