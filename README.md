@@ -71,5 +71,5 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 
 ### 🚀 Projetos (Ongoing)
 
-* 📘 **[`infra-sec-field-notes`](https://github.com/GinzuM/infra-sec-field-notes)** — Diário técnico com topologias, troubleshooting e labs de redes/segurança.
+* 🧠 **[`brain`](https://github.com/GinzuM/Brain)** — Segundo cérebro técnico (compatível com Obsidian) com comandos de troubleshooting, topologias e anotações de certificações.
 * 🌐 **`ginzu-interactive-cv`** — Currículo web interativo *(em planejamento)*.
