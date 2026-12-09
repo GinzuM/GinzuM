@@ -23,6 +23,12 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 * **Mentalidade:** Documentar o que aprendo, automatizar o que se repete e construir ferramentas úteis.
 
 ---
+<p align="left">
+  <a href="https://ginzus-room-dev.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🖥️_GINZU'S_ROOM-Currículo_3D_Interativo_(ASCII)-a855f7?style=for-the-badge&labelColor=05070b" alt="Explorar Ginzu's Room 3D" />
+  </a>
+</p>
+---
 
 ### 🧰 Stack & Ferramentas
 
