@@ -11,7 +11,11 @@
   [![Field Notes](https://img.shields.io/badge/Diário_Técnico_&_Labs-6E40C9?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/GinzuM/infra-sec-field-notes)
 
 </div>
-
+<p align="center">
+  <a href="https://ginzus-room-dev.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🖥️_GINZU'S_ROOM-Currículo_3D_Interativo_(ASCII)-a855f7?style=for-the-badge&labelColor=05070b" alt="Explorar Ginzu's Room 3D" />
+  </a>
+</p>
 ---
 
 ### 🛡️ Perfil Técnico
@@ -22,12 +26,6 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 * **Foco atual:** Arquitetura de Redes, Firewalls & Segurança Ofensiva/Defensiva (Fortinet / IBSEC) e Repertório Multi-linguagem.
 * **Mentalidade:** Documentar o que aprendo, automatizar o que se repete e construir ferramentas úteis.
 
----
-<p align="left">
-  <a href="https://ginzus-room-dev.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🖥️_GINZU'S_ROOM-Currículo_3D_Interativo_(ASCII)-a855f7?style=for-the-badge&labelColor=05070b" alt="Explorar Ginzu's Room 3D" />
-  </a>
-</p>
 ---
 
 ### 🧰 Stack & Ferramentas
@@ -77,5 +75,10 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 
 ### 🚀 Projetos (Ongoing)
 
-* 🧠 **[`Brain`](https://github.com/GinzuM/Brain)** — Segundo cérebro técnico (compatível com Obsidian) com comandos de troubleshooting, topologias e anotações de certificações.
-* 🌐 **`ginzu-interactive-cv`** — Currículo web interativo *(em planejamento)*.
+🖥️ Ginzu's Room — Portfólio & Currículo 3D Interativo
+🔗 **[Acessar o Quarto 3D](https://ginzus-room-dev.vercel.app/)** · 💻 **[Código-fonte](https://github.com/GinzuM/interactive-cv)**
+Quarto isométrico 3D renderizado em tempo real com shader **WebGL ASCII (`Three.js` + GLSL)**, zoom em primeira pessoa e easter eggs escondidos.
+
+
+🧠 **[`Brain`](https://github.com/GinzuM/Brain)** — Segundo cérebro técnico (compatível com Obsidian) com comandos de troubleshooting, topologias e anotações de certificações.
+
