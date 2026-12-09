@@ -84,3 +84,9 @@ Quarto isométrico 3D renderizado em tempo real com shader **WebGL ASCII (`Three
 
 🧠 **[`Brain`](https://github.com/GinzuM/Brain)** — Segundo cérebro técnico (compatível com Obsidian) com comandos de troubleshooting, topologias e anotações de certificações.
 
+🕹️ Mini-Me — Avatar 3D Estilo PS1
+🔗 **[Ver Mini-Me ao vivo](https://mini-me-ginzu.vercel.app/)** · 💻 **[Código-fonte](https://github.com/GinzuM/mini-me)**
+
+Avatar 3D interativo de corpo inteiro no estilo **PlayStation 1** (`Three.js` + shader GLSL com vertex snapping e quantização 15-bit), animações interativas, rotação 360° e rastreamento de cursor.
+
+
