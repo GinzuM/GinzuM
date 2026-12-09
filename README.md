@@ -16,6 +16,7 @@
     <img src="https://img.shields.io/badge/-GINZU'S_ROOM-a855f7?style=for-the-badge&labelColor=05070f" alt="Explorar Ginzu's Room 3D" />
   </a>
 </p>
+
 ---
 
 ### 🛡️ Perfil Técnico
@@ -58,9 +59,9 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 
 ### 🎓 Formação Acadêmica
 
-* ![UAM](https://img.shields.io/badge/UAM-2025-00875A?style=flat-square) **Pós-Graduação em Cibersegurança**
-* ![UNIVESP](https://img.shields.io/badge/UNIVESP-2020--2024-E63946?style=flat-square) **Engenharia da Computação**
-* ![UNIVESP](https://img.shields.io/badge/UNIVESP-2020--2023-E63946?style=flat-square) **Tecnologia da Informação** *(Ênfase em IoT)*
+* ![UAM](https://img.shields.io/badge/UAM-2025--2025-00875A?style=flat-square) **Pós-Graduação em Cibersegurança**
+* ![UNIVESP](https://img.shields.io/badge/UNIVESP-2020--2024-00875A?style=flat-square) **Engenharia da Computação**
+* ![UNIVESP](https://img.shields.io/badge/UNIVESP-2020--2023-00875A?style=flat-square) **Tecnologia da Informação** *(Ênfase em IoT)*
 
 ---
 
@@ -77,6 +78,7 @@ Venho direcionando minha evolução técnica para atuar cada vez mais fundo em *
 
 🖥️ Ginzu's Room — Portfólio & Currículo 3D Interativo
 🔗 **[Acessar o Quarto 3D](https://ginzus-room-dev.vercel.app/)** · 💻 **[Código-fonte](https://github.com/GinzuM/interactive-cv)**
+
 Quarto isométrico 3D renderizado em tempo real com shader **WebGL ASCII (`Three.js` + GLSL)**, zoom em primeira pessoa e easter eggs escondidos.
 
 
